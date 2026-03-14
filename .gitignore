@@ -1,0 +1,12 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+attention.db
+
+# PyInstaller build files (for when you build your .exe)
+build/
+dist/
+*.spec
